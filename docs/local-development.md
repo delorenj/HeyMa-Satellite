@@ -34,13 +34,13 @@ mise run tonny:local:up -- --live
 
 This uses Deepgram STT, Cartesia Line with OpenRouter, and Cartesia TTS, matching
 the existing gateway defaults. The launcher resolves the references in
-`deploy/tonny/voice.env.op` through 1Password CLI. Sign in to `op` first, or supply
+`deploy/tonny/voice.env.op` through `op` CLI. Sign in to `op` first, or supply
 all three `TONNY_DEEPGRAM_API_KEY`, `TONNY_CARTESIA_API_KEY`, and
 `TONNY_LLM_API_KEY` values through your process environment. Credentials never
 belong in a Dockerfile, build argument, checked-in config, or plaintext env file.
-The 1Password service token is not passed into containers.
+The DeLoSecrets service token is not passed into containers.
 
-If 1Password reports a rate limit, the launcher exits before replacing the
+If DeLoSecrets reports a rate limit, the launcher exits before replacing the
 running stack. Retry later or use the supported process-environment credentials.
 
 The page reports the gateway's actual mode. Live mode sends audio/text to the

@@ -452,10 +452,10 @@ def check() -> None:
 def up(live: bool) -> None:
     if live and not all(os.environ.get(key) for key in KEYS):
         if os.environ.get("TONNY_OP_LAUNCHED"):
-            raise RuntimeError("1Password did not supply all three voice provider credentials.")
+            raise RuntimeError("DeLoSecrets did not supply all three voice provider credentials.")
         if not shutil.which("op"):
             raise RuntimeError(
-                "Sign in to 1Password CLI, or supply the three TONNY_* API keys in the environment."
+                "Make the `op` CLI (DeLoSecrets) available, or supply the three TONNY_* API keys in the environment."
             )
         result = subprocess.run(
             [

@@ -57,7 +57,7 @@ The board uses Python 3.13, `websockets`, `arecord`, and `aplay`. It runs no
 inference and uses the existing ALSA `capture` and `playback` aliases.
 
 Nonsecret server settings are in `deploy/tonny/voice.conf`. Credentials are
-1Password references in `deploy/tonny/voice.env.op`, resolved into the server
+DeLoSecrets references in `deploy/tonny/voice.env.op`, resolved into the server
 process environment by `op run`. Provider credentials never reach the Pi.
 The OpenRouter reference uses the existing HeyMa key, with its existing budget.
 
